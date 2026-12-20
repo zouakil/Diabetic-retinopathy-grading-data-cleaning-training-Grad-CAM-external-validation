@@ -18,8 +18,10 @@ Data/
 *.pt
 *.ckpt
 *.safetensors
-archive_v1/models/
+*.npy
 archive_v1/
+archive/v1/
+archive/v3_candidates/aborted_local_runs/
 
 # Secrets and credentials
 kaggle.json
@@ -37,3 +39,5 @@ desktop.ini
 # Archives and logs
 *.zip
 *.log
+# Local Kaggle run scripts (not part of the project)
+kaggle/

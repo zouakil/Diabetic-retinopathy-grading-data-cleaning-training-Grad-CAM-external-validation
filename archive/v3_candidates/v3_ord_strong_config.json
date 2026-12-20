@@ -1,0 +1,26 @@
+{
+  "name": "v3_ord_strong",
+  "head": "ordinal",
+  "arch": "efficientnet_b0",
+  "epochs": 20,
+  "patience": 6,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.1,
+  "sampler_power": 0.5,
+  "strong_aug": true,
+  "split_dir": "data/splits_v3",
+  "img_dir": "data/processed_512_masked",
+  "num_workers": 4,
+  "seed": 42,
+  "best_epoch": 14,
+  "best_val": {
+    "acc": 0.8227091633466136,
+    "qwk": 0.9042027017553881,
+    "auc_macro": 0.9298756432362015,
+    "auc_referable": 0.9724806589302387
+  },
+  "torch": "2.11.0+cu130",
+  "device": "cuda"
+}

@@ -31,7 +31,8 @@ NOTES
     - IDRiD is licensed CC-BY-4.0: cite the dataset (Porwal et al., Data 2018, 3(3), 25).
 
 USAGE (from the project root, with the virtual environment active)
-    python -m src.prepare_external
+    python -m src.prepare_external          # v2 images
+    python -m src.prepare_external --mask   # v3 images (background masked)
 """
 
 from pathlib import Path
@@ -46,6 +47,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BASE = ROOT / "data" / "external" / "idrid"
 RAW = BASE / "raw" / "B. Disease Grading"
 OUT_IMG = BASE / "processed_512"
+MASK = False   # set by --mask: writes processed_512_masked with the v3 preprocessing
 IMG_FOLDERS = {"train": "a. Training Set", "test": "b. Testing Set"}
 
 
@@ -72,6 +74,10 @@ def find_columns(df, csv_name):
 
 def main():
     """Prepare all labelled IDRiD images and write labels.csv."""
+    import sys
+    global OUT_IMG, MASK
+    if "--mask" in sys.argv:
+        MASK, OUT_IMG = True, BASE / "processed_512_masked"
     gt_dir = RAW / "2. Groundtruths"
     csvs = sorted(gt_dir.glob("*.csv"))
     if not csvs:
@@ -111,8 +117,9 @@ def main():
             continue
         img = cv2.imread(str(path))
         assert img is not None, f"Could not read {path}"
-        img = preprocess(cv2.cvtColor(img, cv2.COLOR_BGR2RGB))
+        img = preprocess(cv2.cvtColor(img, cv2.COLOR_BGR2RGB), mask=MASK)
         cv2.imwrite(str(dst), cv2.cvtColor(img, cv2.COLOR_RGB2BGR))
+        assert cv2.imread(str(dst)) is not None, f"Written file is unreadable: {dst}"
 
     # 3. Labels file
     labels = pd.DataFrame({"id_code": ids,

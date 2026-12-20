@@ -1,0 +1,11 @@
+{
+  "rule": "highest validation QWK",
+  "val_qwk": {
+    "v3_ce": 0.8889815941052885,
+    "v3_ce_strong": 0.9088735484339424,
+    "v3_ord_strong": 0.9042027017553881,
+    "v3_b3_ce_strong": 0.9070445828852046,
+    "v3_b3_ord_strong": 0.904914083672498
+  },
+  "winner": "v3_ce_strong"
+}
