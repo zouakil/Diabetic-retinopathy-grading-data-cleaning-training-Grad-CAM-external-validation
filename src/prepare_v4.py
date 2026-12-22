@@ -126,8 +126,16 @@ def _verify(pair):
     return count_inliers(_sift(a), _sift(b))
 
 
+def _verify_query(job):
+    """All candidates of one query image: its SIFT features are computed once."""
+    q, others = job
+    fq = _sift(q)
+    return [count_inliers(fq, _sift(o)) for o in others]
+
+
 def cross_check(query, base, workers):
     """query/base: DataFrames with columns dataset, image, path. Returns verified pairs."""
+    print(f"embedding {len(query)} query and {len(base)} base images", flush=True)
     eq, eb = embed(list(query.path)), embed(list(base.path))
     qd, bd = query.dataset.to_numpy(), base.dataset.to_numpy()
     cand = []
@@ -138,9 +146,20 @@ def cross_check(query, base, workers):
             order = np.argsort(-row)[:MAX_CAND]
             keep = [j for r, j in enumerate(order) if r < TOP_K or row[j] >= COS_CANDIDATE]
             cand += [(s + i, int(j)) for j in keep]
-    jobs = [(query.path.iloc[i], base.path.iloc[j]) for i, j in cand]
+    by_query = {}
+    for i, j in cand:
+        by_query.setdefault(i, []).append(j)
+    order = sorted(by_query)
+    jobs = [(query.path.iloc[i], [base.path.iloc[j] for j in by_query[i]]) for i in order]
+    print(f"verifying {len(cand)} candidate pairs for {len(order)} query images", flush=True)
+    res = {}
     with ProcessPoolExecutor(workers) as ex:
-        inl = list(ex.map(_verify, jobs, chunksize=16))
+        for n, (i, r) in enumerate(zip(order, ex.map(_verify_query, jobs, chunksize=8))):
+            res[i] = r
+            if n % 500 == 0:
+                print(f"  verified {n}/{len(order)} query images", flush=True)
+    cand = [(i, j) for i in order for j in by_query[i]]
+    inl = [res[i][k] for i in order for k in range(len(by_query[i]))]
     rows = [{"dataset_a": query.dataset.iloc[i], "image_a": query.image.iloc[i],
              "dataset_b": base.dataset.iloc[j], "image_b": base.image.iloc[j],
              "cosine": float(eq[i] @ eb[j]), "inliers": n} for (i, j), n in zip(cand, inl)]
