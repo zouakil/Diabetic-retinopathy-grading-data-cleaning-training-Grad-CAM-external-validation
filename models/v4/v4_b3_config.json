@@ -1,0 +1,47 @@
+{
+ "name": "v4_b3",
+ "arch": "efficientnet_b3",
+ "root": "/tmp/v4data",
+ "out": "/kaggle/working/models_v4",
+ "epochs": 20,
+ "epoch_size": 20000,
+ "patience": 6,
+ "batch_size": 16,
+ "lr": 0.0003,
+ "weight_decay": 0.01,
+ "label_smoothing": 0.1,
+ "aptos_share": 0.25,
+ "num_workers": 4,
+ "seed": 42,
+ "max_batches": 0,
+ "deadline": 1797989783.2624023,
+ "best_epoch": 18,
+ "best": {
+  "epoch": 18,
+  "train_loss": 0.7155282486438751,
+  "lr": 8.127413744904804e-06,
+  "score": 0.8561800747832375,
+  "aptos_qwk": 0.9053615866073449,
+  "aptos_acc": 0.8346613545816733,
+  "aptos_auc_referable": 0.9597839135654261,
+  "eyepacs_qwk": 0.8069985629591302,
+  "eyepacs_acc": 0.8352119026149685,
+  "eyepacs_auc_referable": 0.9430745046286412
+ },
+ "data": {
+  "aptos_train": 2485,
+  "aptos_conflict_removed": 17,
+  "eyepacs_dropped_cross_match": 0,
+  "eyepacs_train": 79830,
+  "val_aptos": 502,
+  "val_eyepacs": 4436
+ },
+ "fixed_shape": {
+  "h": 0.38,
+  "w": 0.38,
+  "coverage": 0.9846,
+  "n_images": 82315
+ },
+ "torch": "2.11.0+cu130",
+ "device": "cuda"
+}

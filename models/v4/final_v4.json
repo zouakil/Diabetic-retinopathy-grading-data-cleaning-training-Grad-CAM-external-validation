@@ -1,0 +1,590 @@
+{
+ "selection": {
+  "candidates_val_score": {
+   "v4_b0": 0.853798251285487,
+   "v4_b3": 0.8561800747832375
+  },
+  "ensemble_val_score": 0.8614355818161434,
+  "members": [
+   "v4_b0",
+   "v4_b3"
+  ],
+  "val_score_argmax": 0.8614355818161434,
+  "cutoffs": [
+   0.87,
+   1.5,
+   2.31,
+   3.28
+  ],
+  "val_score_final": 0.8799247663123173,
+  "referable_threshold": 0.2,
+  "fixed_shape": {
+   "h": 0.38,
+   "w": 0.38,
+   "coverage": 0.9846,
+   "n_images": 82315
+  }
+ },
+ "APTOS test": {
+  "n": 500,
+  "v4": {
+   "QWK": {
+    "value": 0.918,
+    "ci95": [
+     0.8932,
+     0.9385
+    ]
+   },
+   "accuracy": {
+    "value": 0.828,
+    "ci95": [
+     0.792,
+     0.86
+    ]
+   },
+   "referable AUC": {
+    "value": 0.9824,
+    "ci95": [
+     0.9721,
+     0.991
+    ]
+   },
+   "sensitivity": {
+    "value": 0.9898,
+    "ci95": [
+     0.9733,
+     1.0
+    ]
+   },
+   "specificity": {
+    "value": 0.9013,
+    "ci95": [
+     0.8664,
+     0.9324
+    ]
+   }
+  },
+  "v3": {
+   "QWK": 0.91,
+   "accuracy": 0.846,
+   "referable AUC": 0.9755,
+   "sensitivity": 0.9031,
+   "specificity": 0.9441
+  },
+  "v4 - v3": {
+   "QWK": {
+    "value": 0.008,
+    "ci95": [
+     -0.0125,
+     0.0321
+    ]
+   },
+   "accuracy": {
+    "value": -0.018,
+    "ci95": [
+     -0.048,
+     0.014
+    ]
+   },
+   "referable AUC": {
+    "value": 0.007,
+    "ci95": [
+     -0.0019,
+     0.0178
+    ]
+   },
+   "sensitivity": {
+    "value": 0.0867,
+    "ci95": [
+     0.0506,
+     0.13
+    ]
+   },
+   "specificity": {
+    "value": -0.0428,
+    "ci95": [
+     -0.0676,
+     -0.0229
+    ]
+   }
+  },
+  "mcnemar referable": {
+   "only v4 right": 17,
+   "only v3 right": 13,
+   "p": 0.5846647117286922
+  }
+ },
+ "EyePACS test": {
+  "n": 4436,
+  "v4": {
+   "QWK": {
+    "value": 0.8381,
+    "ci95": [
+     0.8213,
+     0.8535
+    ]
+   },
+   "accuracy": {
+    "value": 0.8224,
+    "ci95": [
+     0.8111,
+     0.8336
+    ]
+   },
+   "referable AUC": {
+    "value": 0.9558,
+    "ci95": [
+     0.947,
+     0.9636
+    ]
+   },
+   "sensitivity": {
+    "value": 0.8993,
+    "ci95": [
+     0.8793,
+     0.9179
+    ]
+   },
+   "specificity": {
+    "value": 0.8777,
+    "ci95": [
+     0.8673,
+     0.8878
+    ]
+   }
+  },
+  "v3": {
+   "QWK": 0.4907,
+   "accuracy": 0.7193,
+   "referable AUC": 0.8063,
+   "sensitivity": 0.3877,
+   "specificity": 0.9535
+  },
+  "v4 - v3": {
+   "QWK": {
+    "value": 0.3475,
+    "ci95": [
+     0.3116,
+     0.3805
+    ]
+   },
+   "accuracy": {
+    "value": 0.103,
+    "ci95": [
+     0.0895,
+     0.1152
+    ]
+   },
+   "referable AUC": {
+    "value": 0.1495,
+    "ci95": [
+     0.1336,
+     0.1657
+    ]
+   },
+   "sensitivity": {
+    "value": 0.5116,
+    "ci95": [
+     0.4767,
+     0.5442
+    ]
+   },
+   "specificity": {
+    "value": -0.0759,
+    "ci95": [
+     -0.0878,
+     -0.0645
+    ]
+   }
+  },
+  "mcnemar referable": {
+   "only v4 right": 553,
+   "only v3 right": 382,
+   "p": 2.4810698089468526e-08
+  }
+ },
+ "IDRiD all": {
+  "n": 516,
+  "v4": {
+   "QWK": {
+    "value": 0.8276,
+    "ci95": [
+     0.7941,
+     0.8577
+    ]
+   },
+   "accuracy": {
+    "value": 0.6434,
+    "ci95": [
+     0.6008,
+     0.6841
+    ]
+   },
+   "referable AUC": {
+    "value": 0.9701,
+    "ci95": [
+     0.9567,
+     0.9813
+    ]
+   },
+   "sensitivity": {
+    "value": 0.8978,
+    "ci95": [
+     0.8647,
+     0.9279
+    ]
+   },
+   "specificity": {
+    "value": 0.9171,
+    "ci95": [
+     0.8744,
+     0.9538
+    ]
+   }
+  },
+  "v3": {
+   "QWK": 0.7348,
+   "accuracy": 0.5019,
+   "referable AUC": 0.9333,
+   "sensitivity": 0.7895,
+   "specificity": 0.9585
+  },
+  "v4 - v3": {
+   "QWK": {
+    "value": 0.0928,
+    "ci95": [
+     0.0642,
+     0.1238
+    ]
+   },
+   "accuracy": {
+    "value": 0.1415,
+    "ci95": [
+     0.1008,
+     0.1822
+    ]
+   },
+   "referable AUC": {
+    "value": 0.0368,
+    "ci95": [
+     0.0203,
+     0.0551
+    ]
+   },
+   "sensitivity": {
+    "value": 0.1084,
+    "ci95": [
+     0.0732,
+     0.1474
+    ]
+   },
+   "specificity": {
+    "value": -0.0415,
+    "ci95": [
+     -0.0769,
+     -0.0056
+    ]
+   }
+  },
+  "mcnemar referable": {
+   "only v4 right": 40,
+   "only v3 right": 13,
+   "p": 0.0002685401188191605
+  }
+ },
+ "IDRiD test 103": {
+  "n": 103,
+  "v4": {
+   "QWK": {
+    "value": 0.7111,
+    "ci95": [
+     0.6024,
+     0.8011
+    ]
+   },
+   "accuracy": {
+    "value": 0.5437,
+    "ci95": [
+     0.4466,
+     0.6408
+    ]
+   },
+   "referable AUC": {
+    "value": 0.9267,
+    "ci95": [
+     0.8741,
+     0.966
+    ]
+   },
+   "sensitivity": {
+    "value": 0.8281,
+    "ci95": [
+     0.7333,
+     0.9143
+    ]
+   },
+   "specificity": {
+    "value": 0.8205,
+    "ci95": [
+     0.6905,
+     0.9394
+    ]
+   }
+  },
+  "v3": {
+   "QWK": 0.569,
+   "accuracy": 0.3786,
+   "referable AUC": 0.8778,
+   "sensitivity": 0.7344,
+   "specificity": 0.9231
+  },
+  "v4 - v3": {
+   "QWK": {
+    "value": 0.1421,
+    "ci95": [
+     0.0646,
+     0.2262
+    ]
+   },
+   "accuracy": {
+    "value": 0.165,
+    "ci95": [
+     0.0777,
+     0.2524
+    ]
+   },
+   "referable AUC": {
+    "value": 0.0489,
+    "ci95": [
+     -0.0013,
+     0.1053
+    ]
+   },
+   "sensitivity": {
+    "value": 0.0938,
+    "ci95": [
+     0.0152,
+     0.1834
+    ]
+   },
+   "specificity": {
+    "value": -0.1026,
+    "ci95": [
+     -0.2105,
+     -0.0238
+    ]
+   }
+  },
+  "mcnemar referable": {
+   "only v4 right": 7,
+   "only v3 right": 5,
+   "p": 0.7744140625
+  }
+ },
+ "Messidor-2": {
+  "n": 1744,
+  "v4": {
+   "QWK": {
+    "value": 0.8462,
+    "ci95": [
+     0.8253,
+     0.864
+    ]
+   },
+   "accuracy": {
+    "value": 0.7471,
+    "ci95": [
+     0.7271,
+     0.7666
+    ]
+   },
+   "referable AUC": {
+    "value": 0.956,
+    "ci95": [
+     0.9444,
+     0.9674
+    ]
+   },
+   "sensitivity": {
+    "value": 0.9256,
+    "ci95": [
+     0.9007,
+     0.9501
+    ]
+   },
+   "specificity": {
+    "value": 0.805,
+    "ci95": [
+     0.7844,
+     0.8274
+    ]
+   }
+  },
+  "v3": {
+   "QWK": 0.5219,
+   "accuracy": 0.6405,
+   "referable AUC": 0.8482,
+   "sensitivity": 0.3829,
+   "specificity": 0.9946
+  },
+  "v4 - v3": {
+   "QWK": {
+    "value": 0.3244,
+    "ci95": [
+     0.2842,
+     0.3649
+    ]
+   },
+   "accuracy": {
+    "value": 0.1067,
+    "ci95": [
+     0.0826,
+     0.1302
+    ]
+   },
+   "referable AUC": {
+    "value": 0.1078,
+    "ci95": [
+     0.087,
+     0.1278
+    ]
+   },
+   "sensitivity": {
+    "value": 0.5427,
+    "ci95": [
+     0.4989,
+     0.5861
+    ]
+   },
+   "specificity": {
+    "value": -0.1896,
+    "ci95": [
+     -0.2101,
+     -0.1679
+    ]
+   }
+  },
+  "mcnemar referable": {
+   "only v4 right": 250,
+   "only v3 right": 246,
+   "p": 0.892863550290741
+  }
+ },
+ "rule (Messidor-2)": {
+  "decision": "KEEP",
+  "values": {
+   "referable AUC": 0.956,
+   "sensitivity": 0.9256,
+   "QWK": 0.8462
+  },
+  "KEEP": {
+   "referable AUC": 0.95,
+   "sensitivity": 0.85,
+   "QWK": 0.8
+  },
+  "RETRAIN": {
+   "referable AUC": 0.9,
+   "sensitivity": 0.75,
+   "QWK": 0.7
+  }
+ },
+ "background stress test": {
+  "APTOS val | 128 | v4": {
+   "QWK black": 0.926,
+   "QWK filled": 0.9203,
+   "grade changes": 8,
+   "newly missed": 0,
+   "newly caught": 0,
+   "p": 1.0
+  },
+  "APTOS val | 128 | v3": {
+   "QWK black": 0.9089,
+   "QWK filled": 0.8808,
+   "grade changes": 28,
+   "newly missed": 11,
+   "newly caught": 1,
+   "p": 0.00634765625
+  },
+  "APTOS val | 200 | v4": {
+   "QWK black": 0.926,
+   "QWK filled": 0.9198,
+   "grade changes": 6,
+   "newly missed": 0,
+   "newly caught": 0,
+   "p": 1.0
+  },
+  "APTOS val | 200 | v3": {
+   "QWK black": 0.9089,
+   "QWK filled": 0.882,
+   "grade changes": 43,
+   "newly missed": 12,
+   "newly caught": 2,
+   "p": 0.012939453125
+  },
+  "APTOS val | noise | v4": {
+   "QWK black": 0.926,
+   "QWK filled": 0.9161,
+   "grade changes": 13,
+   "newly missed": 0,
+   "newly caught": 1,
+   "p": 1.0
+  },
+  "APTOS val | noise | v3": {
+   "QWK black": 0.9089,
+   "QWK filled": 0.7694,
+   "grade changes": 100,
+   "newly missed": 13,
+   "newly caught": 4,
+   "p": 0.049041748046875
+  },
+  "Messidor-2 | 128 | v4": {
+   "QWK black": 0.8462,
+   "QWK filled": 0.8492,
+   "grade changes": 66,
+   "newly missed": 0,
+   "newly caught": 9,
+   "p": 0.00390625
+  },
+  "Messidor-2 | 128 | v3": {
+   "QWK black": 0.5219,
+   "QWK filled": 0.3586,
+   "grade changes": 130,
+   "newly missed": 85,
+   "newly caught": 0,
+   "p": 5.169878828456423e-26
+  },
+  "Messidor-2 | 200 | v4": {
+   "QWK black": 0.8462,
+   "QWK filled": 0.8492,
+   "grade changes": 68,
+   "newly missed": 0,
+   "newly caught": 10,
+   "p": 0.001953125
+  },
+  "Messidor-2 | 200 | v3": {
+   "QWK black": 0.5219,
+   "QWK filled": 0.3524,
+   "grade changes": 159,
+   "newly missed": 69,
+   "newly caught": 0,
+   "p": 3.3881317890172014e-21
+  },
+  "Messidor-2 | noise | v4": {
+   "QWK black": 0.8462,
+   "QWK filled": 0.8411,
+   "grade changes": 71,
+   "newly missed": 3,
+   "newly caught": 8,
+   "p": 0.2265625
+  },
+  "Messidor-2 | noise | v3": {
+   "QWK black": 0.5219,
+   "QWK filled": 0.3167,
+   "grade changes": 304,
+   "newly missed": 104,
+   "newly caught": 7,
+   "p": 2.8012475593516644e-23
+  },
+  "success (v4)": false
+ }
+}

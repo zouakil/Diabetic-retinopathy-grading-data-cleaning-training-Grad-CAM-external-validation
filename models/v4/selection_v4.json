@@ -1,0 +1,26 @@
+{
+ "candidates_val_score": {
+  "v4_b0": 0.853798251285487,
+  "v4_b3": 0.8561800747832375
+ },
+ "ensemble_val_score": 0.8614355818161434,
+ "members": [
+  "v4_b0",
+  "v4_b3"
+ ],
+ "val_score_argmax": 0.8614355818161434,
+ "cutoffs": [
+  0.87,
+  1.5,
+  2.31,
+  3.28
+ ],
+ "val_score_final": 0.8799247663123173,
+ "referable_threshold": 0.2,
+ "fixed_shape": {
+  "h": 0.38,
+  "w": 0.38,
+  "coverage": 0.9846,
+  "n_images": 82315
+ }
+}

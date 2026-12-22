@@ -41,3 +41,6 @@ desktop.ini
 *.log
 # Local Kaggle run scripts (not part of the project)
 kaggle/
+
+# v4 tables (contain dataset labels: not redistributable)
+models/v4/v4_tables/
