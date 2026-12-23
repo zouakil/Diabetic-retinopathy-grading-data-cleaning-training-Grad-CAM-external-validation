@@ -15,7 +15,6 @@ A PyTorch project for five-class diabetic retinopathy (DR) grading from retinal 
   - Replacing the background moves v4's QWK by at most 0.01; v3 lost 85 referable eyes on Messidor-2.
 
 Student project, Digital Health Engineering, UM6SS. Author: Zakaria OUAKIL
-License: MIT
 
 ## Key results (v4)
 
@@ -139,7 +138,7 @@ A few hundred local images are enough to align v4 with IDRiD's grading conventio
 
     dr-project/
     ├── README.md
-    ├── LICENSE, requirements.txt, .gitignore
+    ├── requirements.txt, .gitignore
     ├── docs/PROTOCOL_v4.md          # v4 protocol, written before training
     ├── src/
     │   ├── clean_data.py            # exact duplicates, unusable images
@@ -199,7 +198,7 @@ All reported v4 runs used these scripts on Kaggle (CPU for preparation, Tesla T4
 - **The corner artefact** in the Grad-CAM maps: check padding, or use higher-resolution explanations.
 - **Clinician review** of the hard cases from notebooks 04 and 09.
 
-## Data sources, citations and license notes
+## Data sources and citations
 
 - **APTOS 2019:** [Kaggle competition](https://www.kaggle.com/c/aptos2019-blindness-detection). EyePACS: [Kaggle Diabetic Retinopathy Detection (2015)](https://www.kaggle.com/c/diabetic-retinopathy-detection), using the resized copy by B. Warner. Follow each competition's terms; no data is redistributed here.
 - **IDRiD:** Porwal P. et al., Data 2018, 3(3), 25 ([DOI](https://doi.org/10.3390/data3030025)), CC BY 4.0.
@@ -209,7 +208,7 @@ All reported v4 runs used these scripts on Kaggle (CPU for preparation, Tesla T4
 - **Literature comparison:** Gulshan V. et al., JAMA 2016;316(22):2402–2410. Voets M., Møllersen K., Bongo L.A., PLoS ONE 2019;14(6):e0217541.
 - **Methods:** Tan and Le (2019), EfficientNet; Selvaraju et al. (2017), Grad-CAM; Lowe (2004), SIFT; Ross Wightman, PyTorch Image Models (timm).
 
-Project code license: MIT (see `LICENSE`). The datasets and dependencies have their own terms.
+The datasets and dependencies have their own terms.
 
 ## Disclaimer
 
